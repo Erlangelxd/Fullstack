@@ -19,7 +19,7 @@ from django.contrib import admin
 from django.urls import path, include
 from django.http import HttpResponse
 def home(request):
-    return HttpResponse("Bienvenido a la API Django CRUD")
+    return HttpResponse("<h1>Bienvenido a mi API Django CRUD :3</h1>")
 
 urlpatterns = [
     path("admin/", admin.site.urls),

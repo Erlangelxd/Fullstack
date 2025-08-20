@@ -4,5 +4,5 @@ from tareas import views
 router=routers.DefaultRouter()
 router.register(r'tareas', views.TaskView, "tareas")
 urlpatterns=[
-    path("api/v1/", include(router.urls))
+    path("api/v1/", include(router.urls)),
 ]

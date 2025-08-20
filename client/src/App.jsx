@@ -7,7 +7,7 @@ function App () {
     <BrowserRouter>
       <Navigation />
       <Routes>
-        <Route path="/" element={<Navigate to="/tasks"/>} />
+        <Route path="/" element={<Navigation to="/tasks"/>} />
         <Route path="/tasks" element={<TaskPage />} />
         <Route path="/tasks-create" element={<TaskFormPage />} />
       </Routes>

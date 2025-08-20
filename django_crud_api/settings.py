@@ -37,15 +37,16 @@ INSTALLED_APPS = [
     "django.contrib.sessions",
     "django.contrib.messages",
     "django.contrib.staticfiles",
-    "corsheaders", 
+    'corsheaders', 
     "rest_framework",
     "tareas" 
 ]
 
 MIDDLEWARE = [
+    
     "django.middleware.security.SecurityMiddleware",
     "django.contrib.sessions.middleware.SessionMiddleware",
-    "corsheaders.middleware.CorsMiddleware",
+    'corsheaders.middleware.CorsMiddleware',
     "django.middleware.common.CommonMiddleware",
     "django.middleware.csrf.CsrfViewMiddleware",
     "django.contrib.auth.middleware.AuthenticationMiddleware",
@@ -126,15 +127,21 @@ STATIC_URL = "static/"
 DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
 
 #Autorizacion de urls
+CORS_ALLOW_ALL_ORIGINS = True
+# CORS_ALLOWED_ORIGINS = [
+#     "https://turbo-spoon-5gv7xv74wrg734r7r-5173.app.github.dev",
+#     'https://localhost:8000',
+#     "http://localhost:5173",
+# ]
 
-CORS_ALLOWED_ORIGINS = [
-    "https://crispy-space-pancake-69vx4vxrj466h46x-800.app.github.dev0",
-    "https://example.com",
-    "https://sub.example.com",
-    "http://localhost:8080",
-    "http://127.0.0.1:9000",
+CSRF_TRUSTED_ORIGINS = [
+    "https://turbo-spoon-5gv7xv74wrg734r7r-5173.app.github.dev",
+    "https://turbo-spoon-5gv7xv74wrg734r7r-8000.app.github.dev",
+    'https://localhost:8000',
+    "http://localhost:5173",
 ]
 
-CSRF_TRUSTED_ORIGINS = ['https://localhost:8000', 
-                        "https://crispy-space-pancake-69vx4vxrj466h46x-800.app.github.dev0"
-                        ]
+# # REST Framework settings 
+# REST_FRAMEWORK = {
+#     'DEFAULT_SCHEMA_CLASS':'rest_framework.Schemas.coreapi.AutoSchema',
+# }
